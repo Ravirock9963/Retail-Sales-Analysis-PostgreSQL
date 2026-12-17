@@ -89,19 +89,13 @@ The report includes queries to:
 
 # Key Findings
 
-The following figures are reported in the PDF's SQL result tables and findings section:
-
-Sales by Product Category
-
-Category	                       Total sales                             	Transaction count
-
-Electronics	                       313,810	                                    684
-
-Clothing	                         311,070	                                    701
-
-Beauty	                           286,840	                                    612
-
-Electronics recorded the highest total sales, followed by Clothing and Beauty.
+1. Top-Selling Category: Electronics generated the highest sales (313,810), followed by Clothing (311,070) and Beauty (286,840).
+2. Customer Demographics: The average age of Beauty customers was 40.39 years.
+3. Top Customers: Customer ID 3 had the highest sales (38,440), followed by Customer IDs 1 and 5.
+4. Monthly Sales: December recorded the highest sales in both 2022 (72,880) and 2023 (69,145).
+5. Sales by Time: Evening had the highest transaction count (1,062), followed by Morning (558) and Afternoon (377).
+6. Unique Customers: Clothing had the highest number of unique customers (149), followed by Electronics (144) and Beauty (141).
+7. Gender Analysis: Female customers recorded 354 Electronics transactions, while male customers recorded 353 Clothing transactions.
 
 
 
