@@ -2,7 +2,7 @@
 
 # Project Overview
 
--This project uses PostgreSQL to explore retail transaction data and answer practical business questions. The analysis focuses on sales performance, product categories, customer purchasing patterns, monthly revenue, and transaction timing.
+This project uses PostgreSQL to explore retail transaction data and answer practical business questions. The analysis focuses on sales performance, product categories, customer purchasing patterns, monthly revenue, and transaction timing.
 -SQL is used to inspect the dataset, address selected data-quality issues, summarize transaction records, and produce results that can support business discussions.
 
 # Project Objectives
